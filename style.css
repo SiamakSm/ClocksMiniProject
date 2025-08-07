@@ -1,0 +1,73 @@
+/* Digital Clock */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 35px;
+    font-style: bold;
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    text-align: center;
+}
+
+
+#clockDiv {
+    font-family: Arial, sans-serif;
+    font-size: 105px;
+    border: 2px #ffffff solid;
+    width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/* Analog Clock */
+
+#clockContainer {
+    position: relative;
+    margin: auto;
+    margin-bottom: 80px;
+    width: 400px;
+    height: 400px;
+    background-image: url("clock.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+#hour,
+#minute,
+#second {
+    position: absolute;
+    border-radius: 10px;
+    background-color: #333;
+    transform-origin: bottom;
+}
+
+#hour {
+    width: 1.9%;
+    height: 22%;
+    top: 28%;
+    left: 49.9%;
+    opacity: 0.9;
+    background-color: yellow;
+}
+
+#minute {
+    width: 1.4%;
+    height: 30%;
+    top: 20%;
+    left: 50.1%;
+    opacity: 0.9;
+    background-color: green;
+}
+
+#second {
+    width: 1%;
+    height: 40%;
+    top: 10%;
+    left: 50.4%;
+    opacity: 0.9;
+    background-color: red;
+}
